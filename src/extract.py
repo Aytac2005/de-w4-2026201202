@@ -56,7 +56,7 @@ def fetch_page(day, page):
         wait += random.uniform(0, 1)                    # jitter
         log.warning("day=%s page=%s retry_in=%.2f", day, page, wait)
         time.sleep(wait)
-
+    log.error("day=%s page=%s %s cəhddən sonra vaz keçdik", day, page, MAX_RETRIES)
     raise RuntimeError(f"day={day} page={page}: {MAX_RETRIES} cəhddən sonra alınmadı")
 
 
