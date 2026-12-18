@@ -3,4 +3,5 @@ __pycache__/
 .env
 silver/
 gold/
-*.duckdb
+*.duckdbairflow_home/
+.cvenv/
