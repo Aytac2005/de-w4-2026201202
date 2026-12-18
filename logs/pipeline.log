@@ -1,0 +1,17 @@
+2026-12-18 21:05:32,300 INFO day=2026-11-03 page=1 attempt=1 status=200
+2026-12-18 21:05:34,347 INFO day=2026-11-03 page=2 attempt=1 status=200
+2026-12-18 21:05:36,404 INFO day=2026-11-03 page=3 attempt=1 status=200
+2026-12-18 21:05:38,446 INFO day=2026-11-03 page=4 attempt=1 status=200
+2026-12-18 21:05:40,497 INFO day=2026-11-03 page=5 attempt=1 status=200
+2026-12-18 21:05:42,558 INFO day=2026-11-03 page=6 attempt=1 status=200
+2026-12-18 21:05:44,581 INFO day=2026-11-03 page=7 attempt=1 status=200
+2026-12-18 21:05:44,581 INFO day=2026-11-03 page=7 boş, dayanırıq
+2026-12-18 21:07:01,978 INFO day=2026-11-03 silver_rows=120 files=6
+2026-12-18 21:07:02,004 INFO day=2026-11-03 gold_rows=5
+2026-12-18 21:16:01,471 INFO day=2026-11-03 loaded_rows=5 table_count=5
+2026-12-18 21:17:07,562 INFO day=2026-11-03 loaded_rows=5 table_count=5
+2026-12-18 21:17:07,609 INFO day=2026-11-03 loaded_rows=5 table_count=5
+2026-12-18 21:17:07,653 INFO day=2026-11-03 loaded_rows=5 table_count=5
+2026-12-18 21:18:13,806 INFO day=2026-11-03 loaded_rows=5 table_count=5
+2026-12-18 21:18:13,846 INFO day=2026-11-03 loaded_rows=5 table_count=5
+2026-12-18 21:18:13,887 INFO day=2026-11-03 loaded_rows=5 table_count=5
