@@ -5,3 +5,6 @@ silver/
 gold/
 *.duckdbairflow_home/
 .cvenv/
+
+airflow_home/
+.cvenv/
